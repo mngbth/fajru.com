@@ -1,92 +1,1637 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071923">
-<title>NASRU-SPEED | Ferry Management</title>
+<meta name="viewport" content="width=device-width, 
+
+initial-scale=1.0">
+<meta name="theme-color" content="#082D50">
+<title>NASRU SPEED | Book Your Seat</title>
+
 <style>
-:root{--bg:#071923;--panel:#102b38;--panel2:#153746;--line:#28505e;--text:#eaf5f5;--muted:#9bb5bd;--green:#58e0b1;--green2:#20b98a;--orange:#ffb45e;--red:#ff7777;--blue:#75c9f5;--radius:15px;--shadow:0 12px 32px #0003}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#071923,#0a2632 60%,#0b202a);color:var(--text);font:15px/1.45 "Segoe UI",Arial,sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:10px 14px;background:var(--green);color:#06251d;font-weight:700}button:hover{filter:brightness(1.06)}button.secondary{background:#234653;color:var(--text);border:1px solid var(--line)}button.danger{background:#6d3039;color:#fff}button.small{padding:7px 10px;font-size:12px}.app{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.sidebar{background:#081d27;border-right:1px solid var(--line);padding:22px 15px;position:sticky;top:0;height:100vh}.brand{display:flex;gap:11px;align-items:center;padding:5px 8px 24px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--green),#8ed9ef);display:grid;place-items:center;color:#06251d;font-weight:900;font-size:19px}.brand b{font-size:17px;letter-spacing:1.5px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px}.navlabel{font-size:10px;color:#7596a1;letter-spacing:1.6px;padding:14px 10px 7px}.nav button{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:transparent;color:#b7cbd0;margin:3px 0;padding:11px;border-radius:10px;font-weight:600}.nav button.active,.nav button:hover{background:#153744;color:var(--green)}.nav .ico{width:20px;text-align:center;font-size:17px}.sidefoot{position:absolute;bottom:20px;left:20px;right:20px;color:var(--muted);font-size:11px;border-top:1px solid var(--line);padding-top:13px}.main{min-width:0}.topbar{height:74px;padding:0 28px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;background:#0a222dcc;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}.topbar h1{font-size:19px;margin:0}.topbar p{margin:2px 0 0;color:var(--muted);font-size:12px}.topright{display:flex;align-items:center;gap:10px}.pill{padding:6px 10px;border:1px solid var(--line);border-radius:99px;color:var(--green);font-size:11px}.content{padding:25px 28px 45px;max-width:1500px;margin:auto}.pagehead{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px}.pagehead h2{margin:0;font-size:24px}.pagehead p{color:var(--muted);margin:4px 0 0}.grid{display:grid;gap:15px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:18px}.card{background:linear-gradient(145deg,#12313f,#102936);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);min-width:0}.stat{display:flex;justify-content:space-between;align-items:flex-start}.stat small{color:var(--muted)}.stat strong{display:block;font-size:29px;margin-top:7px}.stat .symbol{width:39px;height:39px;border-radius:12px;background:#1b4a51;color:var(--green);display:grid;place-items:center;font-size:19px}.two{grid-template-columns:1.35fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.card h3{margin:0 0 15px;font-size:16px}.muted{color:var(--muted)}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:12px 13px;border-bottom:1px solid #244653;font-size:13px;white-space:nowrap}th{background:#0c2632;color:#9db8c0;font-size:11px;text-transform:uppercase;letter-spacing:.7px}tr:last-child td{border-bottom:0}td strong{color:#f0fbfa}.status{display:inline-block;border-radius:99px;padding:4px 8px;font-size:10px;font-weight:700;background:#244b45;color:var(--green)}.status.pending{background:#51432b;color:#ffd18b}.status.cancelled{background:#512e38;color:#ff9aa5}.status.assigned{background:#24445a;color:#8bd3ff}.status.completed{background:#304a3b;color:#b9e6a9}.actions{display:flex;gap:6px}.fieldgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#a9c2c9}.field input,.field select,.field textarea,input.search{width:100%;background:#091f2a;border:1px solid #315462;color:var(--text);padding:10px 11px;border-radius:9px;outline:none}.field input:focus,.field select:focus,.field textarea:focus,input.search:focus{border-color:var(--green)}.toolbar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.toolbar .search{max-width:260px}.boatgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.boat{position:relative}.boathead{display:flex;justify-content:space-between;align-items:center}.boat h3{font-size:17px;margin:0}.capacity{font-size:11px;color:var(--muted)}.bar{height:8px;background:#284652;border-radius:10px;overflow:hidden;margin:14px 0 8px}.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--green2),var(--green));border-radius:10px}.seatlist{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}.seat{font-size:10px;padding:4px 6px;border-radius:5px;background:#254552;color:#b7cbd0}.seat.used{background:#23624f;color:#b8ffe6}.empty{text-align:center;color:var(--muted);padding:28px}.notice{border:1px solid #5b5134;background:#302e21;color:#f5d69c;padding:12px 14px;border-radius:11px;font-size:12px;margin-bottom:15px}.mapmock{height:230px;border-radius:13px;border:1px solid var(--line);background:radial-gradient(ellipse at 35% 45%,#164b55 0 7%,transparent 7.5%),radial-gradient(ellipse at 70% 65%,#164b55 0 5%,transparent 5.5%),linear-gradient(135deg,#0c303b,#0a202c);position:relative;overflow:hidden;display:grid;place-items:center}.mapmock:before{content:"";position:absolute;width:140%;height:1px;background:#4a9c9b55;transform:rotate(-23deg)}.mapmock:after{content:"";position:absolute;width:140%;height:1px;background:#4a9c9b55;transform:rotate(28deg)}.route{z-index:1;color:var(--green);font-weight:700;text-align:center}.route small{display:block;color:var(--muted);font-weight:400;margin-top:8px}.modal{position:fixed;inset:0;background:#0009;display:none;place-items:center;padding:15px;z-index:20}.modal.show{display:grid}.modalbox{width:min(600px,100%);max-height:90vh;overflow:auto;background:#102b38;border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:var(--shadow)}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.modalhead h3{margin:0}.close{background:transparent;color:var(--muted);font-size:22px;padding:0 5px}.modalfoot{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.hidden{display:none!important}.ticket{background:#f4f7f5;color:#16323a;border-radius:12px;padding:20px;max-width:430px;margin:10px auto}.ticket h2{margin:0;color:#087d61}.ticket .trow{display:flex;justify-content:space-between;border-bottom:1px dashed #abc0bd;padding:8px 0;font-size:13px}.ticket .code{text-align:center;font-weight:900;letter-spacing:4px;padding:15px}.toast{position:fixed;bottom:22px;right:22px;background:#d7fff0;color:#063a2b;padding:12px 17px;border-radius:10px;box-shadow:var(--shadow);z-index:50;font-weight:700;display:none}.toast.show{display:block}.mobilemenu{display:none}
-@media(max-width:950px){.app{grid-template-columns:1fr}.sidebar{position:fixed;left:-260px;z-index:15;width:245px;transition:left .2s}.sidebar.open{left:0}.mobilemenu{display:inline-block}.stats{grid-template-columns:repeat(2,1fr)}.boatgrid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.content{padding:20px 16px}.topbar{padding:0 16px}}
-@media(max-width:560px){.stats,.boatgrid,.three{grid-template-columns:1fr 1fr}.pagehead{align-items:flex-start;flex-direction:column}.fieldgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.topright .pill{display:none}.card{padding:14px}.stat strong{font-size:24px}}
-@media print{body{background:#fff;color:#000}.sidebar,.topbar,.pagehead,.no-print{display:none!important}.app{display:block}.content{padding:0}.ticket{box-shadow:none;margin:0 auto}}
+:root {
+    --navy: #082D50;
+    --blue: #087DBB;
+    --light-blue: #DDF2FF;
+    --pale: #F1F8FC;
+    --text: 
+
+#18344A;
+    --muted: #71899B;
+    --border: #D6E5EF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    
+
+font-family: Arial, sans-serif;
+    color: var(--text);
+    background-color: #EDF5FA;
+    background-image:
+       
+
+ linear-gradient(rgba(255,255,255,.88),
+                        rgba(255,255,255,.88)),
+        url("bg.jpg");
+    
+
+background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* HEADER */
+
+header {
+   
+
+ background: var(--navy);
+    color: white;
+    padding: 13px 20px;
+}
+
+.header-content {
+    max-width: 1050px;
+    
+
+margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    height: 55px;
+    width: 75px;
+  
+
+  object-fit: contain;
+    background: white;
+    border-radius: 7px;
+}
+
+.brand {
+    font-size: 23px;
+    font-
+
+weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.tagline {
+    font-size: 12px;
+    color: #B9DDF4;
+    margin-top: 4px;
+}
+
+/* SLIDESHOW */
+
+.slideshow {
+    max-width: 1050px;
+    height: 245px;
+    margin: 20px auto 0;
+    position: 
+
+relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #DCEAF3;
+    box-shadow: 0 5px 18px rgba
+
+(8,45,80,.12);
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: 
+
+cover;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slide-overlay {
+    
+
+position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(4,35,65,.72),
+        
+
+rgba(4,35,65,.05)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 
+
+35px;
+    color: white;
+    pointer-events: none;
+}
+
+.slide-overlay h2 {
+    font-size: 30px;
+    margin: 0 0 9px;
+}
+
+.slide-overlay p {
+    font-size: 15px;
+    margin: 0;
+}
+
+.dots {
+    position: absolute;
+    bottom: 13px;
+    right: 
+
+20px;
+    display: flex;
+    gap: 7px;
+}
+
+.dot {
+    width: 9px;
+    height: 9px;
+    background: rgba
+
+(255,255,255,.55);
+    border-radius: 50%;
+}
+
+.dot.active {
+    background: white;
+    transform: scale(1.3);
+}
+
+/* MAIN 
+
+*/
+
+main {
+    max-width: 550px;
+    margin: 28px auto 40px;
+    padding: 0 16px;
+}
+
+.intro {
+    text-align: center;
+    
+
+margin-bottom: 22px;
+}
+
+h1 {
+    font-size: 29px;
+    color: var(--navy);
+    margin: 0 0 8px;
+}
+
+.intro p {
+    color: 
+
+var(--muted);
+    font-size: 14px;
+    margin: 0;
+}
+
+.booking-card {
+    background: rgba(255,255,255,.97);
+    
+
+padding: 25px;
+    border-radius: 17px;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 30px rgba
+
+(8,45,80,.09);
+}
+
+.section-title {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: bold;
+    letter-
+
+spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 0 17px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+.field > 
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input, select {
+    
+
+width: 100%;
+    height: 49px;
+    padding: 0 12px;
+    border: 1px solid #C9DCE9;
+    border-radius: 9px;
+    
+
+background: white;
+    color: var(--text);
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid 
+
+#91D5F7;
+    border-color: var(--blue);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 
+
+13px;
+}
+
+/* SELECTION BUTTONS */
+
+.choices {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.choices label {
+    display: block;
+    margin: 0;
+    cursor: pointer;
+}
+
+.choices input {
+    display: none;
+}
+
+.choices span {
+    min-height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+border: 1px solid #C9DCE9;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--
+
+navy);
+    padding: 8px;
+    text-align: center;
+}
+
+.choices input:checked + span {
+    background: var(--light-
+
+blue);
+    border: 2px solid var(--blue);
+    color: var(--navy);
+}
+
+/* PASSENGER CATEGORY */
+
+.category-choices {
+    
+
+grid-template-columns: repeat(3, 1fr);
+}
+
+.fare-display {
+    margin-top: 12px;
+    padding: 13px;
+    background: 
+
+var(--light-blue);
+    border: 1px solid #B8DDF1;
+    border-radius: 9px;
+    color: var(--navy);
+    font-size: 
+
+14px;
+    text-align: center;
+}
+
+.fare-display strong {
+    display: block;
+    font-size: 21px;
+    margin-top: 4px;
+}
+
+.category-note {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 9px 0 0;
+}
+
+/* 
+
+PASSENGER NAME FIELDS */
+
+.passenger-names {
+    margin: 10px 0 20px;
+    display: grid;
+    gap: 9px;
+}
+
+.passenger-
+
+names h4 {
+    margin: 0 0 3px;
+    color: var(--navy);
+    font-size: 14px;
+}
+
+.passenger-names input {
+    height: 
+
+45px;
+    width: 100%;
+    font-size: 14px;
+}
+
+/* RETURN JOURNEY */
+
+hr {
+    border: none;
+    border-top: 1px solid 
+
+var(--border);
+    margin: 23px 0;
+}
+
+.return-heading {
+    display: flex;
+    align-items: center;
+    justify-
+
+content: space-between;
+    gap: 10px;
+}
+
+.return-heading .section-title {
+    margin: 0;
+}
+
+.return-toggle {
+    
+
+display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.return-toggle 
+
+input {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--blue);
+}
+
+#returnFields {
+    margin-top: 20px;
+}
+
+/* 
+
+REVIEW BUTTON */
+
+button {
+    width: 100%;
+    min-height: 53px;
+    background: var(--navy);
+    color: white;
+    
+
+border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-
+
+top: 10px;
+    transition: background .2s;
+}
+
+button:hover {
+    background: var(--blue);
+}
+
+.note {
+    color: var(--
+
+muted);
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 14px;
+}
+
+/* ORDER DETAILS 
+
+*/
+
+#result {
+    display: none;
+    background: #E7F5FD;
+    border: 1px solid #B8DDF1;
+    border-radius: 11px;
+    
+
+padding: 17px;
+    margin-top: 20px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+#result h3 {
+    color: var(--
+
+navy);
+    margin: 0 0 15px;
+}
+
+.order-section {
+    margin-bottom: 14px;
+}
+
+.order-heading {
+    color: var(--blue);
+    
+
+font-weight: bold;
+    font-size: 12px;
+    letter-spacing: .5px;
+    margin-bottom: 5px;
+}
+
+.order-total {
+    
+
+border-top: 1px solid #B8DDF1;
+    padding-top: 12px;
+    margin-top: 12px;
+    color: var(--navy);
+    font-size: 
+
+17px;
+    font-weight: bold;
+}
+
+.order-status {
+    margin-top: 13px;
+    padding: 10px;
+    background: white;
+    
+
+border-radius: 8px;
+    color: #526E80;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+    
+
+background: var(--navy);
+    color: #B9DDF4;
+    text-align: center;
+    font-size: 12px;
+    padding: 20px;
+}
+
+/* 
+
+MOBILE */
+
+@media(max-width: 750px) {
+    .slideshow {
+        margin: 14px 12px 0;
+        height: 190px;
+    }
+
+    
+
+.slide-overlay {
+        padding: 22px;
+    }
+
+    .slide-overlay h2 {
+        font-size: 23px;
+    }
+}
+
+@media(max-
+
+width: 450px) {
+    .booking-card {
+        padding: 19px;
+    }
+
+    .logo {
+        height: 46px;
+        width: 
+
+62px;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .slideshow {
+        
+
+height: 160px;
+    }
+
+    .slide-overlay h2 {
+        font-size: 20px;
+    }
+
+    .slide-overlay p {
+        font-size: 
+
+13px;
+    }
+
+    .category-choices {
+        gap: 6px;
+    }
+
+    .category-choices span {
+        font-size: 12px;
+     
+
+   padding: 6px 3px;
+    }
+}
 </style>
 </head>
+
 <body>
-<div class="app">
-<aside class="sidebar" id="sidebar">
- <div class="brand"><div class="logo">N</div><div><b>NASRU-SPEED</b><small>FERRY OPERATIONS</small></div></div>
- <nav class="nav">
-  <div class="navlabel">OPERATIONS</div>
-  <button class="active" data-page="dashboard"><span class="ico">▦</span>Dashboard</button>
-  <button data-page="bookings"><span class="ico">▤</span>Bookings</button>
-  <button data-page="payments"><span class="ico">＄</span>Payments</button>
-  <button data-page="assignments"><span class="ico">⇄</span>Boat assignment</button>
-  <button data-page="boats"><span class="ico">⛴</span>Boats & seats</button>
-  <div class="navlabel">JOURNEY</div>
-  <button data-page="tracking"><span class="ico">⌖</span>Live tracking</button>
-  <button data-page="tickets"><span class="ico">▣</span>Tickets</button>
-  <div class="navlabel">MANAGEMENT</div>
-  <button data-page="reports"><span class="ico">▥</span>Reports</button>
-  <button data-page="settings"><span class="ico">⚙</span>Simulation settings</button>
- </nav>
- <div class="sidefoot">DEMO ENVIRONMENT · OFFLINE READY<br>All records are sample data stored on this device.</div>
-</aside>
-<main class="main">
- <header class="topbar">
-  <div style="display:flex;align-items:center;gap:12px"><button class="secondary mobilemenu" id="menuBtn">☰</button><div><h1 id="topTitle">Dashboard</h1><p>NASRU-SPEED management console</p></div></div>
-  <div class="topright"><span class="pill">● SIMULATION MODE</span><span class="muted" id="clock"></span></div>
- </header>
- <section class="content" id="view"></section>
+
+<header>
+    <div class="header-content">
+        <img 
+
+src="logo.jpg" class="logo" alt="Nasru Speed Logo">
+        <div>
+            <div class="brand">NASRU 
+
+SPEED</div>
+            <div class="tagline">Your island journey starts here</div>
+        </div>
+    </div>
+</header>
+
+<!-- TOP SLIDESHOW -->
+
+<div class="slideshow">
+
+    <img src="11.png" class="slide active" alt="Nasru 
+
+Speed boat">
+    <img src="22.png" class="slide" alt="Island journey">
+    <img src="33.png" class="slide" 
+
+alt="Speedboat">
+    <img src="44.png" class="slide" alt="Sea journey">
+    <img src="55.png" class="slide" 
+
+alt="Maldives islands">
+
+    <div class="slide-overlay">
+        <h2>Travel With NASRU SPEED</h2>
+        
+
+<p>Thoddoo ↔ Malé</p>
+    </div>
+
+    <div class="dots">
+        <span class="dot active"></span>
+        <span 
+
+class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span 
+
+class="dot"></span>
+    </div>
+
+</div>
+
+<main>
+
+    <div class="intro">
+        <h1>Book Your Seat</h1>
+        
+
+<p>Choose your journey details below.</p>
+    </div>
+
+    <form class="booking-card" id="bookingForm">
+
+        <p 
+
+class="section-title">Your Journey</p>
+
+        <!-- ROUTE -->
+
+        <div class="grid">
+
+            <div 
+
+class="field">
+                <label for="from">From</label>
+                <select id="from" required>
+         
+
+           <option value="Thoddoo">Thoddoo</option>
+                    <option value="Malé">Malé</option>
+       
+
+         </select>
+            </div>
+
+            <div class="field">
+                <label for="to">To</label>
+   
+
+             <select id="to" required>
+                    <option value="Malé">Malé</option>
+                    
+
+<option value="Thoddoo">Thoddoo</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- 
+
+OUTBOUND DATE AND PASSENGERS -->
+
+        <div class="grid">
+
+            <div class="field">
+                <label 
+
+for="date">Travel Date</label>
+                <input type="date" id="date" required>
+            </div>
+
+          
+
+  <div class="field">
+                <label for="people">Number of People</label>
+                <select 
+
+id="people">
+                    <option value="1">1 Person</option>
+                    <option value="2" 
+
+selected>2 People</option>
+                    <option value="3">3 People</option>
+                    <option 
+
+value="4">4 People</option>
+                    <option value="5">5 People</option>
+                    <option 
+
+value="6">6 People</option>
+                    <option value="7">7 People</option>
+                    <option 
+
+value="8">8 People</option>
+                    <option value="9">9 People</option>
+                    <option 
+
+value="10">10 People</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- OUTBOUND 
+
+PASSENGER NAMES -->
+
+        <div id="outboundNames" class="passenger-names"></div>
+
+        <!-- OUTBOUND TIME -->
+
+ 
+
+       <div class="field">
+            <label>Departure Time</label>
+
+            <div class="choices">
+            
+
+    <label>
+                    <input type="radio" name="departure"
+                           value="Morning" 
+
+checked>
+                    <span>Morning</span>
+                </label>
+
+                <label>
+                 
+
+   <input type="radio" name="departure"
+                           value="Afternoon">
+                    
+
+<span>Afternoon</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- PASSENGER CATEGORY 
+
+-->
+
+        <hr>
+
+        <p class="section-title">Passenger Category</p>
+
+        <div class="field">
+
+            
+
+<div class="choices category-choices">
+
+                <label>
+                    <input type="radio" 
+
+name="category"
+                           value="Local" data-price="400" checked>
+                    
+
+<span>Local</span>
+                </label>
+
+                <label>
+                    <input type="radio" 
+
+name="category"
+                           value="Expatriate" data-price="500">
+                    
+
+<span>Expatriate</span>
+                </label>
+
+                <label>
+                    <input type="radio" 
+
+name="category"
+                           value="Tourist" data-price="600">
+                    
+
+<span>Tourist</span>
+                </label>
+
+            </div>
+
+            <div id="fareDisplay" class="fare-
+
+display">
+                Fare per person:
+                <strong>MVR 400/-</strong>
+            </div>
+
+           
+
+ <p class="category-note">
+                Select one category for the entire booking.
+                Different 
+
+passenger categories must be booked separately.
+            </p>
+
+        </div>
+
+        <!-- RETURN JOURNEY -->
+
+    
+
+    <hr>
+
+        <div class="return-heading">
+
+            <p class="section-title">Return Journey</p>
+
+            
+
+<label class="return-toggle">
+                <input type="checkbox" id="returnTrip">
+                Return trip
+ 
+
+           </label>
+
+        </div>
+
+        <div id="returnFields" hidden>
+
+            <div class="grid">
+
+           
+
+     <div class="field">
+                    <label for="returnDate">Return Date</label>
+                    
+
+<input type="date" id="returnDate">
+                </div>
+
+                <div class="field">
+                    
+
+<label for="returnPeople">Return Passengers</label>
+                    <select id="returnPeople">
+               
+
+         <option value="1">1 Person</option>
+                        <option value="2" selected>2 
+
+People</option>
+                        <option value="3">3 People</option>
+                        <option 
+
+value="4">4 People</option>
+                        <option value="5">5 People</option>
+                        
+
+<option value="6">6 People</option>
+                        <option value="7">7 People</option>
+                  
+
+      <option value="8">8 People</option>
+                        <option value="9">9 People</option>
+            
+
+            <option value="10">10 People</option>
+                    </select>
+                </div>
+
+            
+
+</div>
+
+            <!-- RETURN PASSENGER NAMES -->
+
+            <div id="returnNames" class="passenger-
+
+names"></div>
+
+            <div class="field">
+                <label>Return Departure Time</label>
+
+                
+
+<div class="choices">
+
+                    <label>
+                        <input type="radio" name="returnTime"
+   
+
+                            value="Morning" checked>
+                        <span>Morning</span>
+                
+
+    </label>
+
+                    <label>
+                        <input type="radio" name="returnTime"
+            
+
+                   value="Afternoon">
+                        <span>Afternoon</span>
+                    </label>
+
+ 
+
+               </div>
+            </div>
+
+        </div>
+
+        <!-- REVIEW ORDER -->
+
+        <button 
+
+type="submit">Review Order</button>
+
+        <p class="note">
+            Please review your journey and fare 
+
+details before proceeding.
+            All bookings are subject to seat availability and confirmation
+            
+
+by NASRU SPEED.
+        </p>
+
+        <!-- ORDER DETAILS -->
+
+        <div id="result">
+
+            <h3>Order 
+
+Details</h3>
+
+            <div id="summary"></div>
+
+        </div>
+
+    </form>
+
 </main>
-</div>
-<div class="modal" id="modal"><div class="modalbox"><div class="modalhead"><h3 id="modalTitle">New record</h3><button class="close" id="modalClose">×</button></div><div id="modalBody"></div><div class="modalfoot" id="modalFoot"></div></div></div>
-<div class="toast" id="toast"></div>
+
+<footer>
+    NASRU SPEED · 
+
+Thoddoo ↔ Malé
+</footer>
+
 <script>
-"use strict";
-const KEY="nasru_speed_demo_v1";
-const boatSpecs=[{id:"7",name:"NASRU SPEED 7",capacity:36},{id:"8",name:"NASRU SPEED 8",capacity:42},{id:"9",name:"NASRU SPEED 9",capacity:48},{id:"10",name:"NASRU SPEED 10",capacity:54},{id:"11",name:"NASRU SPEED 11",capacity:60},{id:"12",name:"NASRU SPEED 12",capacity:66}];
-const today=()=>new Date().toISOString().slice(0,10);
-const plusDays=n=>{let d=new Date();d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};
-function seed(){return {bookings:[
-{id:1001,ref:"NS-1001",name:"Aminath Shifa",phone:"7771234",from:"Thoddoo",to:"Malé",date:today(),time:"08:00",passengers:2,amount:700,payment:"Paid",status:"Assigned",boat:"7",seats:["01","02"],created:new Date().toISOString()},
-{id:1002,ref:"NS-1002",name:"Mohamed Areeb",phone:"7772345",from:"Thoddoo",to:"Malé",date:today(),time:"08:00",passengers:1,amount:350,payment:"Paid",status:"Paid",boat:"",seats:[],created:new Date().toISOString()},
-{id:1003,ref:"NS-1003",name:"Hawwa Mariyam",phone:"7773456",from:"Malé",to:"Thoddoo",date:plusDays(1),time:"14:00",passengers:3,amount:1050,payment:"Pending",status:"Pending",boat:"",seats:[],created:new Date().toISOString()},
-{id:1004,ref:"NS-1004",name:"Ibrahim Rasheed",phone:"7774567",from:"Thoddoo",to:"Malé",date:today(),time:"08:00",passengers:2,amount:700,payment:"Paid",status:"Assigned",boat:"8",seats:["01","02"],created:new Date().toISOString()}
-],assignments:[{id:1,boat:"7",date:today(),time:"08:00",bookingIds:[1001]},{id:2,boat:"8",date:today(),time:"08:00",bookingIds:[1004]}],payments:[{id:1,bookingId:1001,amount:700,method:"Cash",status:"Paid",date:today()},{id:2,bookingId:1004,amount:700,method:"Bank transfer",status:"Paid",date:today()}],tracking:{}}}
-let db=load();
-function load(){try{let x=JSON.parse(localStorage.getItem(KEY));return x&&x.bookings?x:seed()}catch(e){return seed()}}
-function save(){localStorage.setItem(KEY,JSON.stringify(db))}
-function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function money(n){return "MVR "+Number(n||0).toLocaleString("en-US")}
-function toast(msg){let t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2400)}
-function status(s){let cls=String(s).toLowerCase();return `<span class="status ${cls}">${esc(s)}</span>`}
-function booking(id){return db.bookings.find(b=>b.id===Number(id))}
-function assignedCount(boat,date,time){return db.bookings.filter(b=>b.boat===boat&&b.date===date&&b.time===time&&b.status!=="Cancelled").reduce((a,b)=>a+Number(b.passengers),0)}
-function usedSeats(boat,date,time){return db.bookings.filter(b=>b.boat===boat&&b.date===date&&b.time===time&&b.status!=="Cancelled").flatMap(b=>b.seats||[])}
-function nextSeats(boat,date,time,count){let used=new Set(usedSeats(boat,date,time));let result=[];for(let i=1;i<=66&&result.length<count;i++){let s=String(i).padStart(2,"0");if(!used.has(s))result.push(s)}return result}
-function boatSpec(id){return boatSpecs.find(b=>b.id===String(id))}
-function page(p){document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===p));document.getElementById("topTitle").textContent=({dashboard:"Dashboard",bookings:"Bookings",payments:"Payments",assignments:"Boat assignment",boats:"Boats & seats",tracking:"Live tracking",tickets:"Tickets",reports:"Reports",settings:"Simulation settings"})[p]||p;render(p);document.getElementById("sidebar").classList.remove("open")}
-document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>page(b.dataset.page)));
-document.getElementById("menuBtn").onclick=()=>document.getElementById("sidebar").classList.toggle("open");
-document.getElementById("modalClose").onclick=closeModal;
-function openModal(title,body,buttons){document.getElementById("modalTitle").textContent=title;document.getElementById("modalBody").innerHTML=body;document.getElementById("modalFoot").innerHTML=buttons;document.getElementById("modal").classList.add("show")}
-function closeModal(){document.getElementById("modal").classList.remove("show")}
-function field(label,name,value="",type="text",extra=""){return `<div class="field"><label>${label}</label><input name="${name}" type="${type}" value="${esc(value)}" ${extra}></div>`}
-function selectField(label,name,opts,value=""){return `<div class="field"><label>${label}</label><select name="${name}">${opts.map(o=>`<option value="${esc(o.value)}" ${String(o.value)===String(value)?"selected":""}>${esc(o.label)}</option>`).join("")}</select></div>`}
-function render(p="dashboard"){let v=document.getElementById("view");let pages={dashboard:dashboard,bookings:bookingsPage,payments:paymentsPage,assignments:assignmentsPage,boats:boatsPage,tracking:trackingPage,tickets:ticketsPage,reports:reportsPage,settings:settingsPage};v.innerHTML=(pages[p]||dashboard)()}
-function dashboard(){let paid=db.bookings.filter(b=>b.payment==="Paid").reduce((a,b)=>a+b.amount,0),todayBookings=db.bookings.filter(b=>b.date===today()),pending=db.bookings.filter(b=>b.payment!=="Paid"&&b.status!=="Cancelled").length,assigned=db.bookings.filter(b=>b.status==="Assigned").length;
-return `<div class="pagehead"><div><h2>Operations overview</h2><p>Booking, payment and vessel assignment summary.</p></div><button onclick="newBooking()">＋ New booking</button></div>
-<div class="grid stats">
-<div class="card stat"><div><small>Total bookings</small><strong>${db.bookings.length}</strong></div><div class="symbol">▤</div></div>
-<div class="card stat"><div><small>Today's journeys</small><strong>${todayBookings.length}</strong></div><div class="symbol">⛴</div></div>
-<div class="card stat"><div><small>Paid revenue</small><strong style="font-size:22px">${money(paid)}</strong></div><div class="symbol">＄</div></div>
-<div class="card stat"><div><small>Awaiting payment</small><strong>${pending}</strong></div><div class="symbol">◷</div></div>
-</div>
-<div class="grid two"><div class="card"><h3>Recent bookings</h3>${bookingTable(db.bookings.slice().sort((a,b)=>b.id-a.id).slice(0,6),false)}</div><div class="card"><h3>Vessel capacity · today</h3>${boatSpecs.map(b=>{let used=assignedCount(b.id,today(),"08:00");return `<div style="margin:13px 0"><div class="boathead"><b>${b.name}</b><span class="muted">${used}/${b.capacity} seats</span></div><div class="bar"><span style="width:${Math.min(100,used/b.capacity*100)}%"></span></div></div>`}).join("")}<p class="muted" style="font-size:11px">Capacity display uses the 08:00 departure as a sample view.</p></div></div>
-<div class="grid two" style="margin-top:15px"><div class="card"><h3>Quick actions</h3><div class="toolbar"><button onclick="newBooking()">Create booking</button><button class="secondary" onclick="page('assignments')">Assign paid customers</button><button class="secondary" onclick="page('tracking')">View tracking</button></div><p class="muted">Only paid bookings can be assigned to a vessel.</p></div><div class="card"><h3>Simulation status</h3><p><span class="status">ACTIVE</span> Local demo database</p><p class="muted">All sample GPS positions and payment transactions are simulated. No live vessel connection or real payment is made.</p></div></div>`}
-function bookingTable(rows,actions=true){if(!rows.length)return `<div class="empty">No bookings found.</div>`;return `<div class="tablewrap"><table><thead><tr><th>Reference</th><th>Customer</th><th>Journey</th><th>Date / time</th><th>Passengers</th><th>Payment</th><th>Status</th>${actions?"<th>Actions</th>":""}</tr></thead><tbody>${rows.map(b=>`<tr><td><strong>${esc(b.ref)}</strong></td><td>${esc(b.name)}<br><span class="muted">${esc(b.phone)}</span></td><td>${esc(b.from)} → ${esc(b.to)}</td><td>${esc(b.date)}<br>${esc(b.time)}</td><td>${b.passengers}</td><td>${status(b.payment)}</td><td>${status(b.status)}</td>${actions?`<td><div class="actions"><button class="small secondary" onclick="editBooking(${b.id})">Edit</button><button class="small secondary" onclick="showTicket(${b.id})">Ticket</button></div></td>`:""}</tr>`).join("")}</tbody></table></div>`}
-function bookingsPage(){return `<div class="pagehead"><div><h2>Bookings</h2><p>Create and manage passenger reservations.</p></div><button onclick="newBooking()">＋ New booking</button></div><div class="toolbar"><input class="search" id="bookingSearch" placeholder="Search name, phone or reference..." oninput="filterBookings()"><select id="bookingFilter" onchange="filterBookings()" class="search"><option value="">All statuses</option><option>Pending</option><option>Paid</option><option>Assigned</option><option>Cancelled</option></select></div><div id="bookingRows">${bookingTable(db.bookings.slice().sort((a,b)=>b.id-a.id))}</div>`}
-function filterBookings(){let q=document.getElementById("bookingSearch").value.toLowerCase(),s=document.getElementById("bookingFilter").value;let rows=db.bookings.filter(b=>([b.name,b.phone,b.ref].join(" ").toLowerCase().includes(q))&&(!s||b.status===s||b.payment===s));document.getElementById("bookingRows").innerHTML=bookingTable(rows)}
-function newBooking(){openModal("Create booking",`<form id="bookingForm" class="fieldgrid">${field("Customer name","name","","text","required")}${field("Phone number","phone","","tel","required")}${field("Travel date","date",today(),"date","required")}${field("Departure time","time","08:00","time","required")}${selectField("From","from",[{value:"Thoddoo",label:"Thoddoo"},{value:"Malé",label:"Malé"}],"Thoddoo")}${selectField("To","to",[{value:"Malé",label:"Malé"},{value:"Thoddoo",label:"Thoddoo"}],"Malé")}${field("Passengers","passengers",1,"number",'min="1" max="66" required')}${field("Fare per passenger (MVR)","fare",350,"numb
+
+/* SLIDESHOW */
+
+const slides = document.querySelectorAll(".slide");
+const dots = 
+
+document.querySelectorAll(".dot");
+
+let currentSlide = 0;
+
+function showSlide(index) {
+
+    slides.forEach(slide => 
+
+slide.classList.remove("active"));
+    dots.forEach(dot => dot.classList.remove("active"));
+
+    slides
+
+[index].classList.add("active");
+    dots[index].classList.add("active");
+
+    currentSlide = index;
+}
+
+setInterval
+
+(() => {
+    showSlide((currentSlide + 1) % slides.length);
+}, 4000);
+
+
+/* BOOKING FORM */
+
+const form = 
+
+document.getElementById("bookingForm");
+
+const from = document.getElementById("from");
+const to = 
+
+document.getElementById("to");
+
+const date = document.getElementById("date");
+const people = 
+
+document.getElementById("people");
+
+const returnTrip = document.getElementById("returnTrip");
+const returnFields = 
+
+document.getElementById("returnFields");
+const returnDate = document.getElementById("returnDate");
+const 
+
+returnPeople = document.getElementById("returnPeople");
+
+const outboundNamesContainer =
+    
+
+document.getElementById("outboundNames");
+
+const returnNamesContainer =
+    document.getElementById
+
+("returnNames");
+
+const categoryOptions = document.querySelectorAll(
+    'input[name="category"]'
+);
+
+const 
+
+fareDisplay = document.getElementById("fareDisplay");
+
+const today = new Date();
+
+const localToday = new Date(
+    
+
+today.getTime() - today.getTimezoneOffset() * 60000
+).toISOString().slice(0, 10);
+
+date.min = localToday;
+returnDate.min = localToday;
+
+
+/* AUTOMATIC ROUTE SELECTION */
+
+from.addEventListener("change", () => {
+    to.value 
+
+= from.value === "Thoddoo" ? "Malé" : "Thoddoo";
+});
+
+to.addEventListener("change", () => {
+    from.value = 
+
+to.value === "Thoddoo" ? "Malé" : "Thoddoo";
+});
+
+
+/* PASSENGER NAME FIELDS */
+
+function createPassengerNameFields
+
+(selectElement, container, heading) {
+
+    const count = Number(selectElement.value);
+
+    // Keep existing names 
+
+when the passenger count changes
+    const oldNames = Array.from(
+        container.querySelectorAll("input")
+    
+
+).map(input => input.value);
+
+    container.innerHTML = "";
+
+    const title = document.createElement("h4");
+    
+
+title.textContent = heading;
+    container.appendChild(title);
+
+    for (let i = 0; i < count; i++) {
+
+        const 
+
+input = document.createElement("input");
+
+        input.type = "text";
+        input.placeholder = `Passenger ${i 
+
++ 1} full name`;
+        input.required = true;
+        input.autocomplete = "name";
+        input.value = 
+
+oldNames[i] || "";
+
+        container.appendChild(input);
+    }
+}
+
+function updateOutboundNames() {
+
+    
+
+createPassengerNameFields(
+        people,
+        outboundNamesContainer,
+        "Going Passenger Names"
+    );
+
+   
+
+ document.getElementById("result").style.display = "none";
+}
+
+function updateReturnNames() {
+
+    
+
+createPassengerNameFields(
+        returnPeople,
+        returnNamesContainer,
+        "Returning Passenger Names"
+ 
+
+   );
+
+    document.getElementById("result").style.display = "none";
+}
+
+people.addEventListener("change", 
+
+updateOutboundNames);
+returnPeople.addEventListener("change", updateReturnNames);
+
+// Generate the initial 
+
+outbound name fields
+updateOutboundNames();
+
+
+/* RETURN JOURNEY */
+
+returnTrip.addEventListener("change", () => {
+
+    
+
+returnFields.hidden = !returnTrip.checked;
+
+    returnDate.required = returnTrip.checked;
+
+    if 
+
+(returnTrip.checked) {
+
+        returnDate.min = date.value || localToday;
+
+        updateReturnNames();
+
+    } else 
+
+{
+
+        // Remove return name fields from validation when return is disabled
+        
+
+returnNamesContainer.innerHTML = "";
+
+    }
+
+    document.getElementById("result").style.display = "none";
+});
+
+date.addEventListener("change", () => {
+
+    returnDate.min = date.value || localToday;
+
+    if (returnDate.value 
+
+&& returnDate.value < date.value) {
+        returnDate.value = "";
+    }
+
+});
+
+
+/* PASSENGER CATEGORY AND FARE */
+
+function getSelectedCategory() {
+
+    return document.querySelector(
+        'input[name="category"]:checked'
+    
+
+);
+
+}
+
+function updateFare() {
+
+    const selected = getSelectedCategory();
+    const price = Number
+
+(selected.dataset.price);
+
+    fareDisplay.innerHTML = `
+        Fare per person:
+        <strong>MVR ${price}/-
+
+</strong>
+    `;
+
+    document.getElementById("result").style.display = "none";
+}
+
+categoryOptions.forEach(option => 
+
+{
+    option.addEventListener("change", updateFare);
+});
+
+updateFare();
+
+
+/* DATE FORMAT */
+
+function formatDate(value) 
+
+{
+
+    return new Date(value + "T00:00:00")
+        .toLocaleDateString("en-GB", {
+            day: "numeric",
+      
+
+      month: "long",
+            year: "numeric"
+        });
+
+}
+
+
+/* CURRENCY FORMAT */
+
+function formatMoney(amount) {
+
+  
+
+  return "MVR " + Number(amount).toLocaleString("en-US") + "/-";
+
+}
+
+
+/* SAFE TEXT DISPLAY */
+
+function escapeHTML
+
+(value) {
+
+    return value.replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": 
+
+"&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+
+}
+
+
+/* GET PASSENGER NAMES */
+
+function 
+
+getPassengerNames(container) {
+
+    return Array.from(
+        container.querySelectorAll("input")
+    ).map(input 
+
+=> input.value.trim());
+
+}
+
+
+/* CREATE PASSENGER NAME LIST */
+
+function createPassengerList(names) {
+
+    return `
+       
+
+ <ol>
+            ${names.map(name =>
+                `<li>${escapeHTML(name)}</li>`
+            ).join("")}
+       
+
+ </ol>
+    `;
+
+}
+
+
+/* REVIEW ORDER */
+
+form.addEventListener("submit", (event) => {
+
+    event.preventDefault();
+
+    if 
+
+(!form.reportValidity()) return;
+
+    if (from.value === to.value) {
+        alert("Please select different 
+
+islands.");
+        return;
+    }
+
+    if (returnTrip.checked && returnDate.value < date.value) {
+        alert
+
+("Return date cannot be earlier than travel date.");
+        return;
+    }
+
+    /* PASSENGER CATEGORY */
+
+    const 
+
+selectedCategory = getSelectedCategory();
+
+    const category = selectedCategory.value;
+    const pricePerPerson = 
+
+Number(selectedCategory.dataset.price);
+
+
+    /* OUTBOUND JOURNEY */
+
+    const outboundPassengers = Number
+
+(people.value);
+
+    const departure = document.querySelector(
+        'input[name="departure"]:checked'
+    
+
+).value;
+
+    const outboundNames = getPassengerNames(
+        outboundNamesContainer
+    );
+
+    if 
+
+(outboundNames.length !== outboundPassengers ||
+        outboundNames.some(name => name === "")) {
+
+        alert
+
+("Please enter the full name of every going passenger.");
+        return;
+    }
+
+    const outboundFare = 
+
+outboundPassengers * pricePerPerson;
+
+
+    /* RETURN JOURNEY */
+
+    let returnPassengers = 0;
+    let returnFare = 
+
+0;
+    let returnTime = "";
+    let returnNames = [];
+
+    if (returnTrip.checked) {
+
+        returnPassengers = 
+
+Number(returnPeople.value);
+
+        returnTime = document.querySelector(
+            'input
+
+[name="returnTime"]:checked'
+        ).value;
+
+        returnNames = getPassengerNames(
+            
+
+returnNamesContainer
+        );
+
+        if (returnNames.length !== returnPassengers ||
+            
+
+returnNames.some(name => name === "")) {
+
+            alert("Please enter the full name of every returning 
+
+passenger.");
+            return;
+        }
+
+        returnFare = returnPassengers * pricePerPerson;
+
+    }
+
+
+    /* 
+
+TOTAL FARE */
+
+    const totalPassengers = outboundPassengers + returnPassengers;
+    const totalFare = 
+
+outboundFare + returnFare;
+
+
+    /* BUILD ORDER SUMMARY */
+
+    let summary = `
+
+        <div class="order-section">
+
+   
+
+         <div class="order-heading">PASSENGER CATEGORY</div>
+
+            <strong>${escapeHTML(category)}
+
+</strong><br>
+            Fare per person: ${formatMoney(pricePerPerson)}
+
+        </div>
+
+        <hr>
+
+        <div 
+
+class="order-section">
+
+            <div class="order-heading">OUTBOUND JOURNEY</div>
+
+            <strong>
+
+${escapeHTML(from.value)} → ${escapeHTML(to.value)}</strong><br>
+
+            Travel date: ${formatDate
+
+(date.value)}<br>
+
+            Departure: ${escapeHTML(departure)}<br>
+
+            Passengers: 
+
+${outboundPassengers}<br>
+
+            <strong>Passenger Names:</strong>
+
+            ${createPassengerList
+
+(outboundNames)}
+
+            Fare: ${formatMoney(outboundFare)}
+
+        </div>
+
+    `;
+
+
+    /* RETURN JOURNEY DETAILS 
+
+*/
+
+    if (returnTrip.checked) {
+
+        summary += `
+
+            <hr>
+
+            <div class="order-section">
+
+      
+
+          <div class="order-heading">RETURN JOURNEY</div>
+
+                <strong>${escapeHTML(to.value)} → 
+
+${escapeHTML(from.value)}</strong><br>
+
+                Return date: ${formatDate(returnDate.value)}<br>
+
+          
+
+      Departure: ${escapeHTML(returnTime)}<br>
+
+                Passengers: ${returnPassengers}<br>
+
+               
+
+ <strong>Passenger Names:</strong>
+
+                ${createPassengerList(returnNames)}
+
+                Fare: 
+
+${formatMoney(returnFare)}
+
+            </div>
+
+        `;
+
+    } else {
+
+        summary += `
+
+            <div 
+
+class="order-section">
+                <strong>One-way journey</strong>
+            </div>
+
+        `;
+
+    }
+
+
+    /* 
+
+TOTAL */
+
+    summary += `
+
+        <div class="order-total">
+
+            Total Passengers: ${totalPassengers}<br>
+
+   
+
+         Total Fare: ${formatMoney(totalFare)}
+
+        </div>
+
+        <div class="order-status">
+            Order 
+
+review only. Your booking is not confirmed
+            until NASRU SPEED confirms availability.
+        </div>
+
+    
+
+`;
+
+
+    /* DISPLAY ORDER DETAILS */
+
+    document.getElementById("summary").innerHTML = summary;
+
+    const result = 
+
+document.getElementById("result");
+
+    result.style.display = "block";
+
+    result.scrollIntoView({
+        
+
+behavior: "smooth",
+        block: "nearest"
+    });
+
+});
+
+</script>
+
+</body>
+</html>
