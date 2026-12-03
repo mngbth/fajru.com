@@ -3,7 +3,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, 
+
+initial-scale=1.0">
 <meta name="theme-color" content="#082D50">
 <title>NASRU SPEED | Book Your Seat</title>
 
@@ -13,7 +15,9 @@
     --blue: #087DBB;
     --light-blue: #DDF2FF;
     --pale: #F1F8FC;
-    --text: #18344A;
+    --text: 
+
+#18344A;
     --muted: #71899B;
     --border: #D6E5EF;
 }
@@ -24,14 +28,20 @@
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    
+
+font-family: Arial, sans-serif;
     color: var(--text);
     background-color: #EDF5FA;
     background-image:
-        linear-gradient(rgba(255,255,255,.88),
+       
+
+ linear-gradient(rgba(255,255,255,.88),
                         rgba(255,255,255,.88)),
         url("bg.jpg");
-    background-size: cover;
+    
+
+background-size: cover;
     background-position: center;
     background-attachment: fixed;
 }
@@ -39,14 +49,18 @@ body {
 /* HEADER */
 
 header {
-    background: var(--navy);
+   
+
+ background: var(--navy);
     color: white;
     padding: 13px 20px;
 }
 
 .header-content {
     max-width: 1050px;
-    margin: auto;
+    
+
+margin: auto;
     display: flex;
     align-items: center;
     gap: 15px;
@@ -55,14 +69,18 @@ header {
 .logo {
     height: 55px;
     width: 75px;
-    object-fit: contain;
+  
+
+  object-fit: contain;
     background: white;
     border-radius: 7px;
 }
 
 .brand {
     font-size: 23px;
-    font-weight: bold;
+    font-
+
+weight: bold;
     letter-spacing: 1.5px;
 }
 
@@ -78,11 +96,15 @@ header {
     max-width: 1050px;
     height: 245px;
     margin: 20px auto 0;
-    position: relative;
+    position: 
+
+relative;
     overflow: hidden;
     border-radius: 15px;
     background: #DCEAF3;
-    box-shadow: 0 5px 18px rgba(8,45,80,.12);
+    box-shadow: 0 5px 18px rgba
+
+(8,45,80,.12);
 }
 
 .slide {
@@ -90,7 +112,9 @@ header {
     inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: 
+
+cover;
     opacity: 0;
     transition: opacity 1s ease;
 }
@@ -100,17 +124,23 @@ header {
 }
 
 .slide-overlay {
-    position: absolute;
+    
+
+position: absolute;
     inset: 0;
     background: linear-gradient(
         90deg,
         rgba(4,35,65,.72),
-        rgba(4,35,65,.05)
+        
+
+rgba(4,35,65,.05)
     );
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 35px;
+    padding: 
+
+35px;
     color: white;
     pointer-events: none;
 }
@@ -128,7 +158,9 @@ header {
 .dots {
     position: absolute;
     bottom: 13px;
-    right: 20px;
+    right: 
+
+20px;
     display: flex;
     gap: 7px;
 }
@@ -136,7 +168,9 @@ header {
 .dot {
     width: 9px;
     height: 9px;
-    background: rgba(255,255,255,.55);
+    background: rgba
+
+(255,255,255,.55);
     border-radius: 50%;
 }
 
@@ -145,7 +179,9 @@ header {
     transform: scale(1.3);
 }
 
-/* MAIN */
+/* MAIN 
+
+*/
 
 main {
     max-width: 550px;
@@ -155,7 +191,9 @@ main {
 
 .intro {
     text-align: center;
-    margin-bottom: 22px;
+    
+
+margin-bottom: 22px;
 }
 
 h1 {
@@ -165,24 +203,32 @@ h1 {
 }
 
 .intro p {
-    color: var(--muted);
+    color: 
+
+var(--muted);
     font-size: 14px;
     margin: 0;
 }
 
 .booking-card {
     background: rgba(255,255,255,.97);
-    padding: 25px;
+    
+
+padding: 25px;
     border-radius: 17px;
     border: 1px solid var(--border);
-    box-shadow: 0 10px 30px rgba(8,45,80,.09);
+    box-shadow: 0 10px 30px rgba
+
+(8,45,80,.09);
 }
 
 .section-title {
     color: var(--blue);
     font-size: 13px;
     font-weight: bold;
-    letter-spacing: 1px;
+    letter-
+
+spacing: 1px;
     text-transform: uppercase;
     margin: 0 0 17px;
 }
@@ -191,7 +237,9 @@ h1 {
     margin-bottom: 18px;
 }
 
-.field > label {
+.field > 
+
+label {
     display: block;
     font-size: 13px;
     font-weight: bold;
@@ -199,25 +247,33 @@ h1 {
 }
 
 input, select {
-    width: 100%;
+    
+
+width: 100%;
     height: 49px;
     padding: 0 12px;
     border: 1px solid #C9DCE9;
     border-radius: 9px;
-    background: white;
+    
+
+background: white;
     color: var(--text);
     font-size: 15px;
 }
 
 input:focus, select:focus {
-    outline: 2px solid #91D5F7;
+    outline: 2px solid 
+
+#91D5F7;
     border-color: var(--blue);
 }
 
 .grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 13px;
+    gap: 
+
+13px;
 }
 
 /* SELECTION BUTTONS */
@@ -243,17 +299,23 @@ input:focus, select:focus {
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid #C9DCE9;
+    
+
+border: 1px solid #C9DCE9;
     border-radius: 9px;
     font-size: 14px;
     font-weight: bold;
-    color: var(--navy);
+    color: var(--
+
+navy);
     padding: 8px;
     text-align: center;
 }
 
 .choices input:checked + span {
-    background: var(--light-blue);
+    background: var(--light-
+
+blue);
     border: 2px solid var(--blue);
     color: var(--navy);
 }
@@ -261,17 +323,23 @@ input:focus, select:focus {
 /* PASSENGER CATEGORY */
 
 .category-choices {
-    grid-template-columns: repeat(3, 1fr);
+    
+
+grid-template-columns: repeat(3, 1fr);
 }
 
 .fare-display {
     margin-top: 12px;
     padding: 13px;
-    background: var(--light-blue);
+    background: 
+
+var(--light-blue);
     border: 1px solid #B8DDF1;
     border-radius: 9px;
     color: var(--navy);
-    font-size: 14px;
+    font-size: 
+
+14px;
     text-align: center;
 }
 
@@ -288,7 +356,9 @@ input:focus, select:focus {
     margin: 9px 0 0;
 }
 
-/* PASSENGER NAME FIELDS */
+/* 
+
+PASSENGER NAME FIELDS */
 
 .passenger-names {
     margin: 10px 0 20px;
@@ -296,14 +366,18 @@ input:focus, select:focus {
     gap: 9px;
 }
 
-.passenger-names h4 {
+.passenger-
+
+names h4 {
     margin: 0 0 3px;
     color: var(--navy);
     font-size: 14px;
 }
 
 .passenger-names input {
-    height: 45px;
+    height: 
+
+45px;
     width: 100%;
     font-size: 14px;
 }
@@ -312,14 +386,18 @@ input:focus, select:focus {
 
 hr {
     border: none;
-    border-top: 1px solid var(--border);
+    border-top: 1px solid 
+
+var(--border);
     margin: 23px 0;
 }
 
 .return-heading {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-
+
+content: space-between;
     gap: 10px;
 }
 
@@ -328,14 +406,18 @@ hr {
 }
 
 .return-toggle {
-    display: flex;
+    
+
+display: flex;
     align-items: center;
     gap: 7px;
     font-size: 13px;
     cursor: pointer;
 }
 
-.return-toggle input {
+.return-toggle 
+
+input {
     width: 17px;
     height: 17px;
     accent-color: var(--blue);
@@ -345,19 +427,25 @@ hr {
     margin-top: 20px;
 }
 
-/* REVIEW BUTTON */
+/* 
+
+REVIEW BUTTON */
 
 button {
     width: 100%;
     min-height: 53px;
     background: var(--navy);
     color: white;
-    border: none;
+    
+
+border: none;
     border-radius: 10px;
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
-    margin-top: 10px;
+    margin-
+
+top: 10px;
     transition: background .2s;
 }
 
@@ -366,28 +454,36 @@ button:hover {
 }
 
 .note {
-    color: var(--muted);
+    color: var(--
+
+muted);
     text-align: center;
     font-size: 12px;
     line-height: 1.5;
     margin-top: 14px;
 }
 
-/* ORDER DETAILS */
+/* ORDER DETAILS 
+
+*/
 
 #result {
     display: none;
     background: #E7F5FD;
     border: 1px solid #B8DDF1;
     border-radius: 11px;
-    padding: 17px;
+    
+
+padding: 17px;
     margin-top: 20px;
     line-height: 1.8;
     font-size: 14px;
 }
 
 #result h3 {
-    color: var(--navy);
+    color: var(--
+
+navy);
     margin: 0 0 15px;
 }
 
@@ -397,18 +493,24 @@ button:hover {
 
 .order-heading {
     color: var(--blue);
-    font-weight: bold;
+    
+
+font-weight: bold;
     font-size: 12px;
     letter-spacing: .5px;
     margin-bottom: 5px;
 }
 
 .order-total {
-    border-top: 1px solid #B8DDF1;
+    
+
+border-top: 1px solid #B8DDF1;
     padding-top: 12px;
     margin-top: 12px;
     color: var(--navy);
-    font-size: 17px;
+    font-size: 
+
+17px;
     font-weight: bold;
 }
 
@@ -416,7 +518,9 @@ button:hover {
     margin-top: 13px;
     padding: 10px;
     background: white;
-    border-radius: 8px;
+    
+
+border-radius: 8px;
     color: #526E80;
     font-size: 12px;
     text-align: center;
@@ -425,14 +529,18 @@ button:hover {
 /* FOOTER */
 
 footer {
-    background: var(--navy);
+    
+
+background: var(--navy);
     color: #B9DDF4;
     text-align: center;
     font-size: 12px;
     padding: 20px;
 }
 
-/* MOBILE */
+/* 
+
+MOBILE */
 
 @media(max-width: 750px) {
     .slideshow {
@@ -440,7 +548,9 @@ footer {
         height: 190px;
     }
 
-    .slide-overlay {
+    
+
+.slide-overlay {
         padding: 22px;
     }
 
@@ -449,14 +559,18 @@ footer {
     }
 }
 
-@media(max-width: 450px) {
+@media(max-
+
+width: 450px) {
     .booking-card {
         padding: 19px;
     }
 
     .logo {
         height: 46px;
-        width: 62px;
+        width: 
+
+62px;
     }
 
     .brand {
@@ -468,7 +582,9 @@ footer {
     }
 
     .slideshow {
-        height: 160px;
+        
+
+height: 160px;
     }
 
     .slide-overlay h2 {
@@ -476,7 +592,9 @@ footer {
     }
 
     .slide-overlay p {
-        font-size: 13px;
+        font-size: 
+
+13px;
     }
 
     .category-choices {
@@ -485,7 +603,9 @@ footer {
 
     .category-choices span {
         font-size: 12px;
-        padding: 6px 3px;
+     
+
+   padding: 6px 3px;
     }
 }
 </style>
@@ -495,9 +615,13 @@ footer {
 
 <header>
     <div class="header-content">
-        <img src="logo.jpg" class="logo" alt="Nasru Speed Logo">
+        <img 
+
+src="logo.jpg" class="logo" alt="Nasru Speed Logo">
         <div>
-            <div class="brand">NASRU SPEED</div>
+            <div class="brand">NASRU 
+
+SPEED</div>
             <div class="tagline">Your island journey starts here</div>
         </div>
     </div>
@@ -507,23 +631,35 @@ footer {
 
 <div class="slideshow">
 
-    <img src="11.png" class="slide active" alt="Nasru Speed boat">
+    <img src="11.png" class="slide active" alt="Nasru 
+
+Speed boat">
     <img src="22.png" class="slide" alt="Island journey">
-    <img src="33.png" class="slide" alt="Speedboat">
+    <img src="33.png" class="slide" 
+
+alt="Speedboat">
     <img src="44.png" class="slide" alt="Sea journey">
-    <img src="55.png" class="slide" alt="Maldives islands">
+    <img src="55.png" class="slide" 
+
+alt="Maldives islands">
 
     <div class="slide-overlay">
         <h2>Travel With NASRU SPEED</h2>
-        <p>Thoddoo ↔ Malé</p>
+        
+
+<p>Thoddoo ↔ Malé</p>
     </div>
 
     <div class="dots">
         <span class="dot active"></span>
+        <span 
+
+class="dot"></span>
         <span class="dot"></span>
         <span class="dot"></span>
-        <span class="dot"></span>
-        <span class="dot"></span>
+        <span 
+
+class="dot"></span>
     </div>
 
 </div>
@@ -532,87 +668,133 @@ footer {
 
     <div class="intro">
         <h1>Book Your Seat</h1>
-        <p>Choose your journey details below.</p>
+        
+
+<p>Choose your journey details below.</p>
     </div>
 
     <form class="booking-card" id="bookingForm">
 
-        <p class="section-title">Your Journey</p>
+        <p 
+
+class="section-title">Your Journey</p>
 
         <!-- ROUTE -->
 
         <div class="grid">
 
-            <div class="field">
+            <div 
+
+class="field">
                 <label for="from">From</label>
                 <select id="from" required>
-                    <option value="Thoddoo">Thoddoo</option>
+         
+
+           <option value="Thoddoo">Thoddoo</option>
                     <option value="Malé">Malé</option>
-                </select>
+       
+
+         </select>
             </div>
 
             <div class="field">
                 <label for="to">To</label>
-                <select id="to" required>
+   
+
+             <select id="to" required>
                     <option value="Malé">Malé</option>
-                    <option value="Thoddoo">Thoddoo</option>
+                    
+
+<option value="Thoddoo">Thoddoo</option>
                 </select>
             </div>
 
         </div>
 
-        <!-- OUTBOUND DATE AND PASSENGERS -->
+        <!-- 
+
+OUTBOUND DATE AND PASSENGERS -->
 
         <div class="grid">
 
             <div class="field">
-                <label for="date">Travel Date</label>
+                <label 
+
+for="date">Travel Date</label>
                 <input type="date" id="date" required>
             </div>
 
-            <div class="field">
+          
+
+  <div class="field">
                 <label for="people">Number of People</label>
-                <select id="people">
+                <select 
+
+id="people">
                     <option value="1">1 Person</option>
-                    <option value="2" selected>2 People</option>
+                    <option value="2" 
+
+selected>2 People</option>
                     <option value="3">3 People</option>
-                    <option value="4">4 People</option>
+                    <option 
+
+value="4">4 People</option>
                     <option value="5">5 People</option>
-                    <option value="6">6 People</option>
+                    <option 
+
+value="6">6 People</option>
                     <option value="7">7 People</option>
-                    <option value="8">8 People</option>
+                    <option 
+
+value="8">8 People</option>
                     <option value="9">9 People</option>
-                    <option value="10">10 People</option>
+                    <option 
+
+value="10">10 People</option>
                 </select>
             </div>
 
         </div>
 
-        <!-- OUTBOUND PASSENGER NAMES -->
+        <!-- OUTBOUND 
+
+PASSENGER NAMES -->
 
         <div id="outboundNames" class="passenger-names"></div>
 
         <!-- OUTBOUND TIME -->
 
-        <div class="field">
+ 
+
+       <div class="field">
             <label>Departure Time</label>
 
             <div class="choices">
-                <label>
+            
+
+    <label>
                     <input type="radio" name="departure"
-                           value="Morning" checked>
+                           value="Morning" 
+
+checked>
                     <span>Morning</span>
                 </label>
 
                 <label>
-                    <input type="radio" name="departure"
+                 
+
+   <input type="radio" name="departure"
                            value="Afternoon">
-                    <span>Afternoon</span>
+                    
+
+<span>Afternoon</span>
                 </label>
             </div>
         </div>
 
-        <!-- PASSENGER CATEGORY -->
+        <!-- PASSENGER CATEGORY 
+
+-->
 
         <hr>
 
@@ -620,52 +802,78 @@ footer {
 
         <div class="field">
 
-            <div class="choices category-choices">
+            
+
+<div class="choices category-choices">
 
                 <label>
-                    <input type="radio" name="category"
+                    <input type="radio" 
+
+name="category"
                            value="Local" data-price="400" checked>
-                    <span>Local</span>
+                    
+
+<span>Local</span>
                 </label>
 
                 <label>
-                    <input type="radio" name="category"
+                    <input type="radio" 
+
+name="category"
                            value="Expatriate" data-price="500">
-                    <span>Expatriate</span>
+                    
+
+<span>Expatriate</span>
                 </label>
 
                 <label>
-                    <input type="radio" name="category"
+                    <input type="radio" 
+
+name="category"
                            value="Tourist" data-price="600">
-                    <span>Tourist</span>
+                    
+
+<span>Tourist</span>
                 </label>
 
             </div>
 
-            <div id="fareDisplay" class="fare-display">
+            <div id="fareDisplay" class="fare-
+
+display">
                 Fare per person:
                 <strong>MVR 400/-</strong>
             </div>
 
-            <p class="category-note">
+           
+
+ <p class="category-note">
                 Select one category for the entire booking.
-                Different passenger categories must be booked separately.
+                Different 
+
+passenger categories must be booked separately.
             </p>
 
         </div>
 
         <!-- RETURN JOURNEY -->
 
-        <hr>
+    
+
+    <hr>
 
         <div class="return-heading">
 
             <p class="section-title">Return Journey</p>
 
-            <label class="return-toggle">
+            
+
+<label class="return-toggle">
                 <input type="checkbox" id="returnTrip">
                 Return trip
-            </label>
+ 
+
+           </label>
 
         </div>
 
@@ -673,70 +881,110 @@ footer {
 
             <div class="grid">
 
-                <div class="field">
+           
+
+     <div class="field">
                     <label for="returnDate">Return Date</label>
-                    <input type="date" id="returnDate">
+                    
+
+<input type="date" id="returnDate">
                 </div>
 
                 <div class="field">
-                    <label for="returnPeople">Return Passengers</label>
+                    
+
+<label for="returnPeople">Return Passengers</label>
                     <select id="returnPeople">
-                        <option value="1">1 Person</option>
-                        <option value="2" selected>2 People</option>
+               
+
+         <option value="1">1 Person</option>
+                        <option value="2" selected>2 
+
+People</option>
                         <option value="3">3 People</option>
-                        <option value="4">4 People</option>
+                        <option 
+
+value="4">4 People</option>
                         <option value="5">5 People</option>
-                        <option value="6">6 People</option>
+                        
+
+<option value="6">6 People</option>
                         <option value="7">7 People</option>
-                        <option value="8">8 People</option>
+                  
+
+      <option value="8">8 People</option>
                         <option value="9">9 People</option>
-                        <option value="10">10 People</option>
+            
+
+            <option value="10">10 People</option>
                     </select>
                 </div>
 
-            </div>
+            
+
+</div>
 
             <!-- RETURN PASSENGER NAMES -->
 
-            <div id="returnNames" class="passenger-names"></div>
+            <div id="returnNames" class="passenger-
+
+names"></div>
 
             <div class="field">
                 <label>Return Departure Time</label>
 
-                <div class="choices">
+                
+
+<div class="choices">
 
                     <label>
                         <input type="radio" name="returnTime"
-                               value="Morning" checked>
+   
+
+                            value="Morning" checked>
                         <span>Morning</span>
-                    </label>
+                
+
+    </label>
 
                     <label>
                         <input type="radio" name="returnTime"
-                               value="Afternoon">
+            
+
+                   value="Afternoon">
                         <span>Afternoon</span>
                     </label>
 
-                </div>
+ 
+
+               </div>
             </div>
 
         </div>
 
         <!-- REVIEW ORDER -->
 
-        <button type="submit">Review Order</button>
+        <button 
+
+type="submit">Review Order</button>
 
         <p class="note">
-            Please review your journey and fare details before proceeding.
+            Please review your journey and fare 
+
+details before proceeding.
             All bookings are subject to seat availability and confirmation
-            by NASRU SPEED.
+            
+
+by NASRU SPEED.
         </p>
 
         <!-- ORDER DETAILS -->
 
         <div id="result">
 
-            <h3>Order Details</h3>
+            <h3>Order 
+
+Details</h3>
 
             <div id="summary"></div>
 
@@ -747,7 +995,9 @@ footer {
 </main>
 
 <footer>
-    NASRU SPEED · Thoddoo ↔ Malé
+    NASRU SPEED · 
+
+Thoddoo ↔ Malé
 </footer>
 
 <script>
@@ -755,57 +1005,83 @@ footer {
 /* SLIDESHOW */
 
 const slides = document.querySelectorAll(".slide");
-const dots = document.querySelectorAll(".dot");
+const dots = 
+
+document.querySelectorAll(".dot");
 
 let currentSlide = 0;
 
 function showSlide(index) {
 
-    slides.forEach(slide => slide.classList.remove("active"));
+    slides.forEach(slide => 
+
+slide.classList.remove("active"));
     dots.forEach(dot => dot.classList.remove("active"));
 
-    slides[index].classList.add("active");
+    slides
+
+[index].classList.add("active");
     dots[index].classList.add("active");
 
     currentSlide = index;
 }
 
-setInterval(() => {
+setInterval
+
+(() => {
     showSlide((currentSlide + 1) % slides.length);
 }, 4000);
 
 
 /* BOOKING FORM */
 
-const form = document.getElementById("bookingForm");
+const form = 
+
+document.getElementById("bookingForm");
 
 const from = document.getElementById("from");
-const to = document.getElementById("to");
+const to = 
+
+document.getElementById("to");
 
 const date = document.getElementById("date");
-const people = document.getElementById("people");
+const people = 
+
+document.getElementById("people");
 
 const returnTrip = document.getElementById("returnTrip");
-const returnFields = document.getElementById("returnFields");
+const returnFields = 
+
+document.getElementById("returnFields");
 const returnDate = document.getElementById("returnDate");
-const returnPeople = document.getElementById("returnPeople");
+const 
+
+returnPeople = document.getElementById("returnPeople");
 
 const outboundNamesContainer =
-    document.getElementById("outboundNames");
+    
+
+document.getElementById("outboundNames");
 
 const returnNamesContainer =
-    document.getElementById("returnNames");
+    document.getElementById
+
+("returnNames");
 
 const categoryOptions = document.querySelectorAll(
     'input[name="category"]'
 );
 
-const fareDisplay = document.getElementById("fareDisplay");
+const 
+
+fareDisplay = document.getElementById("fareDisplay");
 
 const today = new Date();
 
 const localToday = new Date(
-    today.getTime() - today.getTimezoneOffset() * 60000
+    
+
+today.getTime() - today.getTimezoneOffset() * 60000
 ).toISOString().slice(0, 10);
 
 date.min = localToday;
@@ -815,40 +1091,58 @@ returnDate.min = localToday;
 /* AUTOMATIC ROUTE SELECTION */
 
 from.addEventListener("change", () => {
-    to.value = from.value === "Thoddoo" ? "Malé" : "Thoddoo";
+    to.value 
+
+= from.value === "Thoddoo" ? "Malé" : "Thoddoo";
 });
 
 to.addEventListener("change", () => {
-    from.value = to.value === "Thoddoo" ? "Malé" : "Thoddoo";
+    from.value = 
+
+to.value === "Thoddoo" ? "Malé" : "Thoddoo";
 });
 
 
 /* PASSENGER NAME FIELDS */
 
-function createPassengerNameFields(selectElement, container, heading) {
+function createPassengerNameFields
+
+(selectElement, container, heading) {
 
     const count = Number(selectElement.value);
 
-    // Keep existing names when the passenger count changes
+    // Keep existing names 
+
+when the passenger count changes
     const oldNames = Array.from(
         container.querySelectorAll("input")
-    ).map(input => input.value);
+    
+
+).map(input => input.value);
 
     container.innerHTML = "";
 
     const title = document.createElement("h4");
-    title.textContent = heading;
+    
+
+title.textContent = heading;
     container.appendChild(title);
 
     for (let i = 0; i < count; i++) {
 
-        const input = document.createElement("input");
+        const 
+
+input = document.createElement("input");
 
         input.type = "text";
-        input.placeholder = `Passenger ${i + 1} full name`;
+        input.placeholder = `Passenger ${i 
+
++ 1} full name`;
         input.required = true;
         input.autocomplete = "name";
-        input.value = oldNames[i] || "";
+        input.value = 
+
+oldNames[i] || "";
 
         container.appendChild(input);
     }
@@ -856,30 +1150,42 @@ function createPassengerNameFields(selectElement, container, heading) {
 
 function updateOutboundNames() {
 
-    createPassengerNameFields(
+    
+
+createPassengerNameFields(
         people,
         outboundNamesContainer,
         "Going Passenger Names"
     );
 
-    document.getElementById("result").style.display = "none";
+   
+
+ document.getElementById("result").style.display = "none";
 }
 
 function updateReturnNames() {
 
-    createPassengerNameFields(
+    
+
+createPassengerNameFields(
         returnPeople,
         returnNamesContainer,
         "Returning Passenger Names"
-    );
+ 
+
+   );
 
     document.getElementById("result").style.display = "none";
 }
 
-people.addEventListener("change", updateOutboundNames);
+people.addEventListener("change", 
+
+updateOutboundNames);
 returnPeople.addEventListener("change", updateReturnNames);
 
-// Generate the initial outbound name fields
+// Generate the initial 
+
+outbound name fields
 updateOutboundNames();
 
 
@@ -887,20 +1193,28 @@ updateOutboundNames();
 
 returnTrip.addEventListener("change", () => {
 
-    returnFields.hidden = !returnTrip.checked;
+    
+
+returnFields.hidden = !returnTrip.checked;
 
     returnDate.required = returnTrip.checked;
 
-    if (returnTrip.checked) {
+    if 
+
+(returnTrip.checked) {
 
         returnDate.min = date.value || localToday;
 
         updateReturnNames();
 
-    } else {
+    } else 
+
+{
 
         // Remove return name fields from validation when return is disabled
-        returnNamesContainer.innerHTML = "";
+        
+
+returnNamesContainer.innerHTML = "";
 
     }
 
@@ -911,7 +1225,9 @@ date.addEventListener("change", () => {
 
     returnDate.min = date.value || localToday;
 
-    if (returnDate.value && returnDate.value < date.value) {
+    if (returnDate.value 
+
+&& returnDate.value < date.value) {
         returnDate.value = "";
     }
 
@@ -924,24 +1240,32 @@ function getSelectedCategory() {
 
     return document.querySelector(
         'input[name="category"]:checked'
-    );
+    
+
+);
 
 }
 
 function updateFare() {
 
     const selected = getSelectedCategory();
-    const price = Number(selected.dataset.price);
+    const price = Number
+
+(selected.dataset.price);
 
     fareDisplay.innerHTML = `
         Fare per person:
-        <strong>MVR ${price}/-</strong>
+        <strong>MVR ${price}/-
+
+</strong>
     `;
 
     document.getElementById("result").style.display = "none";
 }
 
-categoryOptions.forEach(option => {
+categoryOptions.forEach(option => 
+
+{
     option.addEventListener("change", updateFare);
 });
 
@@ -950,12 +1274,16 @@ updateFare();
 
 /* DATE FORMAT */
 
-function formatDate(value) {
+function formatDate(value) 
+
+{
 
     return new Date(value + "T00:00:00")
         .toLocaleDateString("en-GB", {
             day: "numeric",
-            month: "long",
+      
+
+      month: "long",
             year: "numeric"
         });
 
@@ -966,19 +1294,25 @@ function formatDate(value) {
 
 function formatMoney(amount) {
 
-    return "MVR " + Number(amount).toLocaleString("en-US") + "/-";
+  
+
+  return "MVR " + Number(amount).toLocaleString("en-US") + "/-";
 
 }
 
 
 /* SAFE TEXT DISPLAY */
 
-function escapeHTML(value) {
+function escapeHTML
+
+(value) {
 
     return value.replace(/[&<>"']/g, char => ({
         "&": "&amp;",
         "<": "&lt;",
-        ">": "&gt;",
+        ">": 
+
+"&gt;",
         '"': "&quot;",
         "'": "&#39;"
     })[char]);
@@ -988,11 +1322,15 @@ function escapeHTML(value) {
 
 /* GET PASSENGER NAMES */
 
-function getPassengerNames(container) {
+function 
+
+getPassengerNames(container) {
 
     return Array.from(
         container.querySelectorAll("input")
-    ).map(input => input.value.trim());
+    ).map(input 
+
+=> input.value.trim());
 
 }
 
@@ -1002,11 +1340,15 @@ function getPassengerNames(container) {
 function createPassengerList(names) {
 
     return `
-        <ol>
+       
+
+ <ol>
             ${names.map(name =>
                 `<li>${escapeHTML(name)}</li>`
             ).join("")}
-        </ol>
+       
+
+ </ol>
     `;
 
 }
@@ -1018,71 +1360,103 @@ form.addEventListener("submit", (event) => {
 
     event.preventDefault();
 
-    if (!form.reportValidity()) return;
+    if 
+
+(!form.reportValidity()) return;
 
     if (from.value === to.value) {
-        alert("Please select different islands.");
+        alert("Please select different 
+
+islands.");
         return;
     }
 
     if (returnTrip.checked && returnDate.value < date.value) {
-        alert("Return date cannot be earlier than travel date.");
+        alert
+
+("Return date cannot be earlier than travel date.");
         return;
     }
 
     /* PASSENGER CATEGORY */
 
-    const selectedCategory = getSelectedCategory();
+    const 
+
+selectedCategory = getSelectedCategory();
 
     const category = selectedCategory.value;
-    const pricePerPerson = Number(selectedCategory.dataset.price);
+    const pricePerPerson = 
+
+Number(selectedCategory.dataset.price);
 
 
     /* OUTBOUND JOURNEY */
 
-    const outboundPassengers = Number(people.value);
+    const outboundPassengers = Number
+
+(people.value);
 
     const departure = document.querySelector(
         'input[name="departure"]:checked'
-    ).value;
+    
+
+).value;
 
     const outboundNames = getPassengerNames(
         outboundNamesContainer
     );
 
-    if (outboundNames.length !== outboundPassengers ||
+    if 
+
+(outboundNames.length !== outboundPassengers ||
         outboundNames.some(name => name === "")) {
 
-        alert("Please enter the full name of every going passenger.");
+        alert
+
+("Please enter the full name of every going passenger.");
         return;
     }
 
-    const outboundFare = outboundPassengers * pricePerPerson;
+    const outboundFare = 
+
+outboundPassengers * pricePerPerson;
 
 
     /* RETURN JOURNEY */
 
     let returnPassengers = 0;
-    let returnFare = 0;
+    let returnFare = 
+
+0;
     let returnTime = "";
     let returnNames = [];
 
     if (returnTrip.checked) {
 
-        returnPassengers = Number(returnPeople.value);
+        returnPassengers = 
+
+Number(returnPeople.value);
 
         returnTime = document.querySelector(
-            'input[name="returnTime"]:checked'
+            'input
+
+[name="returnTime"]:checked'
         ).value;
 
         returnNames = getPassengerNames(
-            returnNamesContainer
+            
+
+returnNamesContainer
         );
 
         if (returnNames.length !== returnPassengers ||
-            returnNames.some(name => name === "")) {
+            
 
-            alert("Please enter the full name of every returning passenger.");
+returnNames.some(name => name === "")) {
+
+            alert("Please enter the full name of every returning 
+
+passenger.");
             return;
         }
 
@@ -1091,10 +1465,14 @@ form.addEventListener("submit", (event) => {
     }
 
 
-    /* TOTAL FARE */
+    /* 
+
+TOTAL FARE */
 
     const totalPassengers = outboundPassengers + returnPassengers;
-    const totalFare = outboundFare + returnFare;
+    const totalFare = 
+
+outboundFare + returnFare;
 
 
     /* BUILD ORDER SUMMARY */
@@ -1103,30 +1481,44 @@ form.addEventListener("submit", (event) => {
 
         <div class="order-section">
 
-            <div class="order-heading">PASSENGER CATEGORY</div>
+   
 
-            <strong>${escapeHTML(category)}</strong><br>
+         <div class="order-heading">PASSENGER CATEGORY</div>
+
+            <strong>${escapeHTML(category)}
+
+</strong><br>
             Fare per person: ${formatMoney(pricePerPerson)}
 
         </div>
 
         <hr>
 
-        <div class="order-section">
+        <div 
+
+class="order-section">
 
             <div class="order-heading">OUTBOUND JOURNEY</div>
 
-            <strong>${escapeHTML(from.value)} → ${escapeHTML(to.value)}</strong><br>
+            <strong>
 
-            Travel date: ${formatDate(date.value)}<br>
+${escapeHTML(from.value)} → ${escapeHTML(to.value)}</strong><br>
+
+            Travel date: ${formatDate
+
+(date.value)}<br>
 
             Departure: ${escapeHTML(departure)}<br>
 
-            Passengers: ${outboundPassengers}<br>
+            Passengers: 
+
+${outboundPassengers}<br>
 
             <strong>Passenger Names:</strong>
 
-            ${createPassengerList(outboundNames)}
+            ${createPassengerList
+
+(outboundNames)}
 
             Fare: ${formatMoney(outboundFare)}
 
@@ -1135,7 +1527,9 @@ form.addEventListener("submit", (event) => {
     `;
 
 
-    /* RETURN JOURNEY DETAILS */
+    /* RETURN JOURNEY DETAILS 
+
+*/
 
     if (returnTrip.checked) {
 
@@ -1145,21 +1539,31 @@ form.addEventListener("submit", (event) => {
 
             <div class="order-section">
 
-                <div class="order-heading">RETURN JOURNEY</div>
+      
 
-                <strong>${escapeHTML(to.value)} → ${escapeHTML(from.value)}</strong><br>
+          <div class="order-heading">RETURN JOURNEY</div>
+
+                <strong>${escapeHTML(to.value)} → 
+
+${escapeHTML(from.value)}</strong><br>
 
                 Return date: ${formatDate(returnDate.value)}<br>
 
-                Departure: ${escapeHTML(returnTime)}<br>
+          
+
+      Departure: ${escapeHTML(returnTime)}<br>
 
                 Passengers: ${returnPassengers}<br>
 
-                <strong>Passenger Names:</strong>
+               
+
+ <strong>Passenger Names:</strong>
 
                 ${createPassengerList(returnNames)}
 
-                Fare: ${formatMoney(returnFare)}
+                Fare: 
+
+${formatMoney(returnFare)}
 
             </div>
 
@@ -1169,7 +1573,9 @@ form.addEventListener("submit", (event) => {
 
         summary += `
 
-            <div class="order-section">
+            <div 
+
+class="order-section">
                 <strong>One-way journey</strong>
             </div>
 
@@ -1178,7 +1584,9 @@ form.addEventListener("submit", (event) => {
     }
 
 
-    /* TOTAL */
+    /* 
+
+TOTAL */
 
     summary += `
 
@@ -1186,28 +1594,38 @@ form.addEventListener("submit", (event) => {
 
             Total Passengers: ${totalPassengers}<br>
 
-            Total Fare: ${formatMoney(totalFare)}
+   
+
+         Total Fare: ${formatMoney(totalFare)}
 
         </div>
 
         <div class="order-status">
-            Order review only. Your booking is not confirmed
+            Order 
+
+review only. Your booking is not confirmed
             until NASRU SPEED confirms availability.
         </div>
 
-    `;
+    
+
+`;
 
 
     /* DISPLAY ORDER DETAILS */
 
     document.getElementById("summary").innerHTML = summary;
 
-    const result = document.getElementById("result");
+    const result = 
+
+document.getElementById("result");
 
     result.style.display = "block";
 
     result.scrollIntoView({
-        behavior: "smooth",
+        
+
+behavior: "smooth",
         block: "nearest"
     });
 
