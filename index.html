@@ -3,232 +3,322 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fahi Fajru Take Away</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#145b39">
+
+<title>FAJRU TUITION CENTER | Quran Learning</title>
+
+<meta name="description" content="Fajru Tuition Center - Quran learning, Hifz and adult Quran classes in a welcoming learning environment.">
 
 <style>
-:root {
-    --orange: #FF5200;
-    --green: #075B3B;
-    --white: #FFFFFF;
-    --light: #FFF8F3;
-}
-
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    color: var(--green);
-    background: var(--white);
-    line-height: 1.6;
+:root {
+    --green: #17633e;
+    --dark-green: #10472e;
+    --light-green: #eaf3e9;
+    --orange: #d89a49;
+    --text: #254638;
+    --muted: #718479;
 }
 
+body {
+    font-family: Arial, sans-serif;
+    background: #f7faf6;
+    color: var(--text);
+}
+
+/* HEADER */
+
 header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 18px 7%;
-    background: white;
+    background: linear-gradient(
+        115deg,
+        #10472e,
+        #17633e 35%,
+        #1b6844 40%,
+        #17633e
+    );
+    color: white;
+    padding: 19px 15px;
+    text-align: center;
 }
 
 .logo {
-    font-size: 23px;
-    font-weight: 900;
-    line-height: 1.1;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 .logo span {
-    color: var(--orange);
+    color: #e4b46e;
 }
 
-nav a {
-    text-decoration: none;
-    color: var(--green);
-    margin-left: 25px;
-    font-weight: bold;
+header p {
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 5px;
 }
+
+/* HERO */
 
 .hero {
-    min-height: 480px;
-    display: flex;
-    align-items: center;
-    padding: 60px 8%;
+    position: relative;
     background:
-    linear-gradient(90deg, rgba(0,0,0,.72), rgba(0,0,0,.12)),
-    url("https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1800&q=85")
-    center/cover;
+        linear-gradient(
+            110deg,
+            rgba(12, 58, 37, 0.87),
+            rgba(23, 99, 62, 0.68) 35%,
+            rgba(23, 99, 62, 0.65) 40%,
+            rgba(12, 58, 37, 0.82)
+        ),
+        url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1400&auto=format&fit=crop&q=85");
+
+    background-position: center;
+    background-size: cover;
     color: white;
+    text-align: center;
+    padding: 85px 18px;
 }
 
-.hero-content {
-    max-width: 540px;
+.hero .arabic {
+    font-size: 34px;
+    color: #f0c58c;
+    margin-bottom: 20px;
+    line-height: 1.8;
 }
 
 .hero h1 {
-    font-size: clamp(38px, 6vw, 65px);
-    line-height: 1.1;
-    margin-bottom: 20px;
+    font-size: 35px;
+    margin-bottom: 15px;
+    line-height: 1.3;
 }
 
 .hero h1 span {
-    color: #FF8A50;
+    color: #e9bc79;
 }
 
 .hero p {
-    font-size: 18px;
-    margin-bottom: 28px;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
 }
 
 .btn {
     display: inline-block;
-    background: var(--orange);
-    color: white;
+    background: #d89a49;
+    color: #173d2b;
     padding: 14px 27px;
-    border-radius: 7px;
+    border-radius: 5px;
     text-decoration: none;
     font-weight: bold;
-    border: none;
-    cursor: pointer;
 }
 
 .btn:hover {
-    background: var(--green);
+    background: #c58432;
 }
 
+/* SECTION */
+
 section {
-    padding: 65px 8%;
+    padding: 42px 6%;
 }
 
 .section-title {
     text-align: center;
-    margin-bottom: 35px;
+    margin-bottom: 28px;
 }
 
 .section-title h2 {
-    font-size: 32px;
-}
-
-.section-title p {
-    color: #777;
-}
-
-.features {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
-
-.feature {
-    background: var(--light);
-    border-radius: 12px;
-    overflow: hidden;
-    text-align: center;
-    padding-bottom: 22px;
-}
-
-.feature img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-}
-
-.feature h3 {
-    margin: 17px 10px 5px;
     color: var(--green);
-}
-
-.feature p {
-    padding: 0 15px;
-    color: #777;
-    font-size: 14px;
-}
-
-.about {
-    background: var(--light);
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 40px;
-}
-
-.about img {
-    width: 100%;
-    height: 340px;
-    object-fit: cover;
-    border-radius: 12px;
-}
-
-.about h2 {
-    font-size: 34px;
-    margin-bottom: 15px;
-}
-
-.about p {
-    color: #555;
-    margin-bottom: 15px;
-}
-
-.contact {
-    text-align: center;
-    background: var(--green);
-    color: white;
-}
-
-.contact h2 {
-    font-size: 34px;
+    font-size: 27px;
     margin-bottom: 10px;
 }
 
-.contact p {
-    margin-bottom: 23px;
+.section-title p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
 }
+
+/* PROGRAMMES */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.06);
+}
+
+.card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 19px;
+}
+
+.card h3 {
+    color: var(--green);
+    margin-bottom: 9px;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* MAIN FOCUS */
+
+.main-focus {
+    background: linear-gradient(
+        115deg,
+        #eaf3e9,
+        #f3efe4 35%,
+        #eaf3e9 40%,
+        #eaf3e9
+    );
+    text-align: center;
+    padding: 43px 20px;
+}
+
+.main-focus h2 {
+    color: var(--green);
+    margin-bottom: 15px;
+}
+
+.main-focus p {
+    max-width: 620px;
+    margin: auto;
+    color: #536d5c;
+    line-height: 1.8;
+}
+
+/* SCHOOL SUBJECTS */
+
+.coming {
+    background: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.coming h2 {
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.coming p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #eaf3e9;
+    padding: 42px 15px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.contact p {
+    color: #5d7565;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.whatsapp {
+    background: #168c50;
+}
+
+.viber {
+    background: #665cac;
+}
+
+/* FOOTER */
 
 footer {
+    background: var(--dark-green);
+    color: white;
     text-align: center;
-    padding: 20px;
-    font-size: 13px;
-    color: #777;
+    padding: 28px 15px;
 }
 
-/* Mobile layout */
-@media(max-width: 700px) {
-    header {
-        padding: 16px 5%;
-    }
+footer span {
+    color: #e4b46e;
+}
 
-    nav a {
-        margin-left: 10px;
-        font-size: 13px;
-    }
+footer p {
+    margin-top: 9px;
+    font-size: 13px;
+    line-height: 1.6;
+}
 
-    .logo {
-        font-size: 18px;
-    }
+/* MOBILE */
+
+@media(max-width: 600px) {
 
     .hero {
-        min-height: 430px;
-        padding: 45px 7%;
-        background-position: center;
+        padding: 70px 15px;
     }
 
-    .features {
-        grid-template-columns: 1fr;
+    .hero h1 {
+        font-size: 29px;
     }
 
-    .about {
-        grid-template-columns: 1fr;
-    }
-
-    .about img {
-        height: 240px;
+    .hero .arabic {
+        font-size: 29px;
     }
 
     section {
-        padding: 45px 6%;
+        padding: 32px 4%;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .card img {
+        height: 190px;
+    }
+
+    .section-title h2 {
+        font-size: 24px;
     }
 }
 </style>
@@ -236,119 +326,226 @@ footer {
 
 <body>
 
-<header>
-    <div class="logo">
-        FAHI <span>FAJRU</span><br>
-        <small style="font-size:11px;letter-spacing:3px;">
-        TAKE AWAY
-        </small>
-    </div>
+<!-- HEADER -->
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#menu">Menu</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<header>
+    <div class="logo">FAJRU <span>☀</span></div>
+    <p>TUITION CENTER</p>
 </header>
 
 <!-- HERO -->
+
 <div class="hero" id="home">
-    <div class="hero-content">
-        <h1>Good Food.<br><span>Made Easy.</span></h1>
-        <p>
-            Fresh, delicious food made for your day.
-            Enjoy great taste with the convenience you deserve.
-        </p>
-        <a href="#menu" class="btn">EXPLORE OUR FOOD</a>
+
+    <div class="arabic" lang="ar" dir="rtl">
+        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
     </div>
+
+    <h1>
+        Begin Your Day<br>
+        <span>With the Quran</span>
+    </h1>
+
+    <p>
+        A welcoming place to learn, read and memorise<br>
+        the Holy Quran.
+    </p>
+
+    <a href="#programmes" class="btn">
+        Explore Our Programmes
+    </a>
+
 </div>
 
-<!-- MENU -->
-<section id="menu">
+<!-- MAIN FOCUS -->
+
+<div class="main-focus">
+
+    <h2>Learning the Quran, Growing with Guidance</h2>
+
+    <p>
+        At Fajru Tuition Center, we believe that learning
+        the Quran from an early age is a valuable foundation.
+        We provide a welcoming learning environment for
+        young learners, Hifz students and adults.
+    </p>
+
+</div>
+
+<!-- PROGRAMMES -->
+
+<section id="programmes">
+
     <div class="section-title">
-        <h2>Something Delicious</h2>
-        <p>Discover what makes every meal special.</p>
-    </div>
 
-    <div class="features">
+        <h2>Our Learning Programmes</h2>
 
-        <div class="feature">
-            <img src="https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=800&q=85"
-                 alt="Rice meal">
-            <h3>Rice & Meals</h3>
-            <p>Delicious meals for every appetite.</p>
-        </div>
-
-        <div class="feature">
-            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85"
-                 alt="Fresh food">
-            <h3>Fresh & Tasty</h3>
-            <p>Enjoy satisfying food made with care.</p>
-        </div>
-
-        <div class="feature">
-            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=85"
-                 alt="Prepared food">
-            <h3>More to Enjoy</h3>
-            <p>Something delicious for your next meal.</p>
-        </div>
+        <p>
+            Opportunities to learn and grow at every stage.
+        </p>
 
     </div>
+
+    <div class="grid">
+
+        <!-- CHILDREN -->
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=700"
+            alt="Holy Quran">
+
+            <div class="card-content">
+
+                <h3>Quran for Children</h3>
+
+                <p>
+                    Quran learning for young children,
+                    especially those below 14 years of age.
+                    Building a strong foundation in Quran reading
+                    and learning.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- HIFZ -->
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=700"
+            alt="Quran memorisation">
+
+            <div class="card-content">
+
+                <h3>Hifz Programme</h3>
+
+                <p>
+                    Dedicated Quran memorisation learning
+                    for students who wish to memorise
+                    the Holy Quran.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ADULTS -->
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?w=700"
+            alt="Adult Quran learning">
+
+            <div class="card-content">
+
+                <h3>Adult Quran Learning</h3>
+
+                <p>
+                    Quran learning opportunities for adults
+                    who wish to begin, improve or continue
+                    their Quran studies.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- SCHOOL SUBJECTS -->
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700"
+            alt="School learning">
+
+            <div class="card-content">
+
+                <h3>School Subjects</h3>
+
+                <p>
+                    Additional academic tuition in school
+                    subjects is planned for the future.
+                    More details will be announced soon.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
-<!-- ABOUT -->
-<section class="about">
-    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"
-         alt="Freshly prepared food">
+<!-- COMING SOON -->
 
-    <div>
-        <h2>Good Food, Made Simple.</h2>
-        <p>
-            At Fahi Fajru Take Away, we believe enjoying
-            good food should be simple and convenient.
-        </p>
-        <p>
-            Whether it is breakfast, lunch or a quick bite,
-            we want to make your day a little better.
-        </p>
-        <a href="#contact" class="btn">GET IN TOUCH</a>
-    </div>
-</section>
+<div class="coming">
+
+    <h2>More Learning Opportunities Coming Soon</h2>
+
+    <p>
+        We look forward to expanding our educational
+        programmes to support students in their
+        academic journey.
+    </p>
+
+</div>
 
 <!-- CONTACT -->
-<section class="contact" id="contact">
-    <h2>Ready to Enjoy?</h2>
-    <p>Get in touch with Fahi Fajru Take Away.</p>
-    <a href="#" class="btn" id="whatsappBtn">ORDER ON WHATSAPP</a>
-</section>
+
+<div class="contact" id="contact">
+
+    <h2>Interested in Joining Us?</h2>
+
+    <p>
+        Contact Fajru Tuition Center for information
+        about our Quran learning programmes.
+        We would be happy to hear from you.
+    </p>
+
+    <div class="contact-buttons">
+
+        <!-- WHATSAPP -->
+
+        <a
+        class="contact-btn whatsapp"
+        href="https://wa.me/9609139983?text=Assalamu%20Alaikum.%20I%20would%20like%20to%20know%20more%20about%20Fajru%20Tuition%20Center."
+        target="_blank"
+        rel="noopener">
+            WhatsApp
+        </a>
+
+        <!-- VIBER -->
+
+        <a
+        class="contact-btn viber"
+        href="viber://chat?number=%2B9609139983">
+            Viber
+        </a>
+
+    </div>
+
+    <p style="margin-top:20px;margin-bottom:0">
+        Contact: +960 9139983
+    </p>
+
+</div>
+
+<!-- FOOTER -->
 
 <footer>
-    © <span id="year"></span> Fahi Fajru Take Away.
-    All rights reserved.
+
+    <h3>FAJRU <span>TUITION CENTER</span></h3>
+
+    <p>Learn • Memorise • Grow</p>
+
+    <p>WhatsApp & Viber: +960 9139983</p>
+
 </footer>
-
-<script>
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
-// Enter your WhatsApp number with country code.
-// Example: 9607XXXXXXX
-const WHATSAPP_NUMBER = "960XXXXXXXX";
-
-document.getElementById("whatsappBtn").addEventListener("click", function(e) {
-    e.preventDefault();
-
-    if (!/^\d{7,15}$/.test(WHATSAPP_NUMBER)) {
-        alert("Please add your WhatsApp number in the HTML code first.");
-        return;
-    }
-
-    window.open(
-        "https://wa.me/" + WHATSAPP_NUMBER,
-        "_blank"
-    );
-});
-</script>
 
 </body>
 </html>
